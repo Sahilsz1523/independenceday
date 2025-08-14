@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Independence Day of India – History, Meaning, Traditions & Quiz</title>
+  <meta name="description" content="A complete, student‑friendly website about India's Independence Day: detailed history, timeline, key leaders, national symbols, celebrations, FAQs, and a fun quiz." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --saffron:#FF9933; --white:#FFFFFF; --green:#138808; --navy:#0a3d62; --ink:#1b1f24; --muted:#6b7280; --bg:#0f172a; --card:#0b1223; --ring:#1f2937;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.65;color:#e5e7eb;background:linear-gradient(180deg,#0b1020 0%,#0f172a 100%);}  
+    a{color:#93c5fd;text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{width:min(1100px,92%);margin-inline:auto}
+
+    /* Header */
+    header{position:sticky;top:0;background:rgba(11,16,32,.75);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.06);z-index:50}
+    nav{display:flex;align-items:center;justify-content:space-between;padding:10px 0}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.3px}
+    .chakra{width:28px;aspect-ratio:1/1;display:inline-grid;place-items:center;border-radius:50%;background:conic-gradient(from 0deg, var(--navy) 0 360deg);mask:radial-gradient(circle at center, #000 53%, #0000 54%);}
+    .chakra::before{content:"";width:2px;height:100%;background:var(--white);position:absolute;transform:rotate(7.5deg);box-shadow:
+      0 0 0 0 var(--white);
+    }
+    /* Navigation */
+    .navlinks{display:flex;gap:14px;flex-wrap:wrap}
+    .navlinks a{padding:8px 12px;border-radius:10px;background:#0b1223;border:1px solid rgba(255,255,255,.06)}
+
+    /* Hero */
+    .hero{position:relative;overflow:hidden;border-bottom:1px solid rgba(255,255,255,.06)}
+    .ribbon{height:8px;background:linear-gradient(90deg,var(--saffron),var(--white),var(--green))}
+    .hero-inner{display:grid;gap:18px;padding:40px 0 30px;align-items:center}
+    .title{font-size:clamp(30px,4vw,52px);line-height:1.15;margin:0;font-weight:800}
+    .subtitle{font-size:clamp(16px,2.2vw,20px);color:#cbd5e1;margin:4px 0 0}
+    .cta{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+    .btn{padding:10px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.08);background:#111827;color:#fff;cursor:pointer}
+    .btn.primary{background:linear-gradient(90deg,var(--saffron),var(--green));border:none;color:#111}
+    .badge{display:inline-block;padding:6px 10px;border-radius:999px;font-size:12px;background:#0b1223;border:1px solid rgba(255,255,255,.06)}
+
+    /* Sections */
+    section{padding:42px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+    section h2{font-size:clamp(22px,3vw,32px);margin:0 0 14px;font-weight:800}
+    p{margin:8px 0 0}
+
+    /* Cards / grids */
+    .grid{display:grid;gap:18px}
+    @media (min-width:780px){.grid.cols-2{grid-template-columns:1fr 1fr}.grid.cols-3{grid-template-columns:repeat(3,1fr)}.grid.cols-4{grid-template-columns:repeat(4,1fr)}}
+    .card{background:#0b1223;border:1px solid rgba(255,255,255,.06);border-radius:16px;padding:18px}
+    .card h3{margin:0 0 8px;font-size:18px}
+    .muted{color:#9aa3af}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:#0b1223;border:1px solid rgba(255,255,255,.06);font-size:12px;margin-right:6px}
+
+    /* Timeline */
+    .timeline{position:relative;margin:8px 0 0;padding-left:16px}
+    .timeline::before{content:"";position:absolute;left:7px;top:0;bottom:0;width:2px;background:linear-gradient(var(--saffron),var(--white),var(--green))}
+    .tick{position:relative;margin:14px 0;padding-left:16px}
+    .tick::before{content:"";position:absolute;left:-3px;top:9px;width:10px;height:10px;border-radius:50%;background:var(--white);border:2px solid var(--navy)}
+    .year{font-weight:800;color:#fff}
+
+    /* Flag figure */
+    .flag{width:100%;max-width:520px;border:1px solid rgba(255,255,255,.08);border-radius:12px;overflow:hidden}
+    .stripe{height:64px}
+    .saffron{background:var(--saffron)}
+    .white{background:var(--white);display:grid;place-items:center}
+    .green{background:var(--green)}
+    .ashoka{width:84px;height:84px;border-radius:50%;border:6px solid #000080;display:grid;place-items:center}
+    .spokes{width:2px;height:36px;background:#000080;position:absolute;}
+    .legend{font-size:14px;color:#cbd5e1;margin-top:8px}
+
+    /* Tables */
+    table{width:100%;border-collapse:collapse;border:1px solid rgba(255,255,255,.1);border-radius:12px;overflow:hidden}
+    th,td{padding:10px;border-bottom:1px solid rgba(255,255,255,.06)}
+    thead th{background:#0b1223;text-align:left}
+
+    /* Quiz */
+    .quiz-q{margin:8px 0 0}
+    .quiz-q label{display:block;margin:6px 0}
+    .quiz-actions{display:flex;gap:10px;margin-top:10px}
+    .notice{background:#102035;border:1px solid rgba(255,255,255,.08);padding:12px;border-radius:12px}
+
+    /* Footer */
+    footer{padding:28px 0;color:#94a3b8}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand"><span class="chakra" aria-hidden="true"></span> Independence Day of India</div>
+        <div class="navlinks">
+          <a href="#about">About</a>
+          <a href="#history">History</a>
+          <a href="#timeline">Timeline</a>
+          <a href="#leaders">Leaders</a>
+          <a href="#symbols">Symbols</a>
+          <a href="#celebrations">Celebrations</a>
+          <a href="#quiz">Quiz</a>
+          <a href="#faq">FAQ</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <div class="ribbon" aria-hidden="true"></div>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="badge">15 August • National Holiday</span>
+        <h1 class="title">India's Independence Day</h1>
+        <p class="subtitle">Observed every year on <strong>15 August</strong>, Independence Day marks India's freedom from British colonial rule in <strong>1947</strong>. The day honors the sacrifices of freedom fighters and celebrates the values of liberty, unity, and democratic ideals.</p>
+        <div class="cta">
+          <a class="btn primary" href="#about">Start Reading</a>
+          <a class="btn" href="#quiz">Try the Quiz</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container grid cols-2">
+      <div>
+        <h2>What is Independence Day?</h2>
+        <p>Independence Day commemorates the <strong>end of British rule</strong> and the birth of India as a sovereign nation on <strong>15 August 1947</strong>. At midnight, the first Prime Minister, <strong>Pandit Jawaharlal Nehru</strong>, addressed the nation with the historic speech often remembered by its opening words, “<em>Tryst with Destiny</em>.”</p>
+        <p>It is a day to reflect on the long struggle for freedom led by countless individuals—well‑known leaders and ordinary citizens alike—and to reaffirm our commitment to the <strong>Constitution</strong>, <strong>democratic values</strong>, and the idea of India as a diverse yet united nation.</p>
+        <div class="notice"><strong>Remember:</strong> Independence Day (15 August) is distinct from <strong>Republic Day</strong> (26 January), which marks the adoption of the Constitution in 1950.</div>
+      </div>
+      <div>
+        <h2>Why it matters</h2>
+        <ul>
+          <li><strong>Freedom & Dignity:</strong> Ending foreign rule after centuries restored self‑determination.</li>
+          <li><strong>Unity in Diversity:</strong> A shared national identity while celebrating many languages, faiths, and cultures.</li>
+          <li><strong>Democratic Path:</strong> Commitment to universal adult franchise, fundamental rights, and the rule of law.</li>
+          <li><strong>Responsibility:</strong> Freedom comes with duties—civic participation, respect for rights, and national development.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="history">
+    <div class="container">
+      <h2>Brief History of the Freedom Struggle</h2>
+      <div class="grid cols-2">
+        <div>
+          <h3>Early Resistance & 1857</h3>
+          <p>The mid‑18th to 19th centuries saw the East India Company consolidate power through wars and treaties. In <strong>1857</strong>, Indian soldiers, princes, and civilians rose in a widespread revolt (often called the First War of Independence). Though suppressed, it ignited a national consciousness. The British Crown then took direct control (the <em>Raj</em>).</p>
+          <h3>Birth of Nationalism</h3>
+          <p>The <strong>Indian National Congress (INC)</strong> formed in <strong>1885</strong>, providing a platform for political dialogue. Early moderates sought constitutional reforms, while extremists demanded swaraj (self‑rule). Key events like the <strong>Partition of Bengal (1905)</strong> and <strong>Swadeshi</strong> movement spurred mass participation.</p>
+        </div>
+        <div>
+          <h3>Gandhian Era</h3>
+          <p><strong>Mahatma Gandhi</strong> led mass, non‑violent movements: the <strong>Non‑Cooperation Movement (1920–22)</strong>, <strong>Civil Disobedience (including the Salt March, 1930)</strong>, and <strong>Quit India (1942)</strong>. These mobilized millions across caste, class, and region.</p>
+          <h3>Path to 1947</h3>
+          <p>World War II strained British resources. Parallel currents included constitutional negotiations, provincial elections, and pressure from multiple organizations, including <strong>Subhas Chandra Bose</strong> and the <strong>Indian National Army (INA)</strong>. Finally, the British Parliament legislated the transfer of power, leading to independence on <strong>15 August 1947</strong> and the creation of <strong>India and Pakistan</strong>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="container">
+      <h2>Freedom Struggle Timeline (Selected)</h2>
+      <div class="timeline">
+        <div class="tick"><span class="year">1857</span> – Uprising across North and Central India against Company rule.</div>
+        <div class="tick"><span class="year">1885</span> – Indian National Congress founded.</div>
+        <div class="tick"><span class="year">1905</span> – Partition of Bengal; Swadeshi and boycott movements grow.</div>
+        <div class="tick"><span class="year">1919</span> – Jallianwala Bagh massacre; Rowlatt Acts provoke nationwide protests.</div>
+        <div class="tick"><span class="year">1920–22</span> – Non‑Cooperation Movement under Gandhi.
+        </div>
+        <div class="tick"><span class="year">1930</span> – Dandi (Salt) March; Civil Disobedience expands across India.</div>
+        <div class="tick"><span class="year">1935</span> – Government of India Act introduces provincial autonomy.</div>
+        <div class="tick"><span class="year">1942</span> – Quit India Movement calls for immediate end to British rule.</div>
+        <div class="tick"><span class="year">1946</span> – INA trials and Naval ratings’ uprising energize public sentiment.</div>
+        <div class="tick"><span class="year">15 Aug 1947</span> – India attains Independence; tricolour hoisted.</div>
+        <div class="tick"><span class="year">26 Jan 1950</span> – Constitution comes into effect; India becomes a Republic.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="leaders">
+    <div class="container">
+      <h2>Key Leaders & Contributors</h2>
+      <div class="grid cols-3">
+        <article class="card"><h3>Mahatma Gandhi (1869–1948)</h3><p class="muted">Architect of non‑violent mass movements; championed satyagraha and swadeshi.</p></article>
+        <article class="card"><h3>Jawaharlal Nehru (1889–1964)</h3><p class="muted">First Prime Minister; articulated a modern, democratic, and secular vision for India.</p></article>
+        <article class="card"><h3>Sardar Vallabhbhai Patel (1875–1950)</h3><p class="muted">“Iron Man of India”; integrated princely states and strengthened national unity.</p></article>
+        <article class="card"><h3>Subhas Chandra Bose (1897–1945?)</h3><p class="muted">Led the INA; pressed for complete independence with uncompromising resolve.</p></article>
+        <article class="card"><h3>Dr. B. R. Ambedkar (1891–1956)</h3><p class="muted">Principal architect of the Constitution; social reformer for equality and justice.</p></article>
+        <article class="card"><h3>Bhagat Singh (1907–1931)</h3><p class="muted">Revolutionary icon who inspired youth with courage, sacrifice, and ideology.</p></article>
+        <article class="card"><h3>Rani Lakshmibai (1828–1858)</h3><p class="muted">Queen of Jhansi; symbol of resistance during 1857.</p></article>
+        <article class="card"><h3>Maulana Abul Kalam Azad (1888–1958)</h3><p class="muted">Scholar‑leader; emphasized national education and unity.</p></article>
+        <article class="card"><h3>Begum Hazrat Mahal (1820–1879)</h3><p class="muted">Led forces in Awadh during 1857; stood against colonial policies.</p></article>
+      </div>
+      <p class="muted" style="margin-top:10px">Many others—Sarojini Naidu, Lala Lajpat Rai, Bal Gangadhar Tilak, Gopal Krishna Gokhale, C. Rajagopalachari, Annie Besant, and countless unnamed citizens—shaped the movement.</p>
+    </div>
+  </section>
+
+  <section id="symbols">
+    <div class="container grid cols-2">
+      <div>
+        <h2>National Symbols & Their Meaning</h2>
+        <h3>Flag (Tiranga)</h3>
+        <p>The tricolour features <strong>saffron</strong> (courage & sacrifice), <strong>white</strong> (peace & truth), and <strong>green</strong> (faith & prosperity) with the <strong>Ashoka Chakra</strong> (24‑spoked navy blue wheel) representing law, motion, and righteousness.</p>
+        <div class="flag" aria-label="Indian Flag (illustration)">
+          <div class="stripe saffron"></div>
+          <div class="stripe white" style="position:relative">
+            <div class="ashoka" role="img" aria-label="Ashoka Chakra" style="position:relative">
+              <!-- 24 spokes -->
+              <svg viewBox="0 0 100 100" width="84" height="84" aria-hidden="true">
+                <circle cx="50" cy="50" r="46" fill="none" stroke="#000080" stroke-width="6"/>
+                <circle cx="50" cy="50" r="6" fill="#000080"/>
+                <!-- spokes -->
+                <g stroke="#000080" stroke-width="2">
+                  <line x1="50" y1="8" x2="50" y2="20" />
+                  <line x1="50" y1="80" x2="50" y2="92" />
+                  <line x1="8" y1="50" x2="20" y2="50" />
+                  <line x1="80" y1="50" x2="92" y2="50" />
+                  <!-- Diagonals and intermediate spokes (total 24) -->
+                  <!-- We'll rotate a spoke using CSS transform via JS for full 24 -->
+                </g>
+              </svg>
+            </div>
+          </div>
+          <div class="stripe green"></div>
+        </div>
+        <p class="legend">Protocol highlights: keep the flag clean and intact; display respectfully; avoid any use that disrespects the emblem or fabric.</p>
+        <h3>Anthem & Song</h3>
+        <ul>
+          <li><strong>National Anthem:</strong> “Jana Gana Mana” (composed by Rabindranath Tagore; adopted in 1950).</li>
+          <li><strong>National Song:</strong> “Vande Mataram” (written by Bankim Chandra Chattopadhyay; adopted in 1950).</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Important Concepts</h2>
+        <table>
+          <thead><tr><th>Term</th><th>Meaning</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Swaraj</strong></td><td>Self‑rule; political independence and moral self‑discipline.</td></tr>
+            <tr><td><strong>Satyagraha</strong></td><td>Non‑violent resistance anchored in truth and civil courage.</td></tr>
+            <tr><td><strong>Swadeshi</strong></td><td>Promoting indigenous goods and self‑reliance; boycotting foreign goods.</td></tr>
+            <tr><td><strong>Purna Swaraj</strong></td><td>Complete independence; declared by the INC in 1930.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="celebrations">
+    <div class="container grid cols-2">
+      <div>
+        <h2>How India Celebrates on 15 August</h2>
+        <ul>
+          <li><strong>Flag Hoisting at the Red Fort, Delhi:</strong> The Prime Minister hoists the tricolour and addresses the nation.</li>
+          <li><strong>21‑Gun Salute:</strong> Ceremonial tribute during the national event in Delhi.</li>
+          <li><strong>Cultural Programs:</strong> Schools, colleges, and communities organize parades, patriotic songs, and skits.</li>
+          <li><strong>Honouring Freedom Fighters:</strong> Felicitations and remembrance events across the country.</li>
+          <li><strong>Public Participation:</strong> Homes, offices, and streets are decorated with tricolour motifs; cleanliness and community service drives.</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Do's & Don'ts (Flag Respect)</h2>
+        <div class="grid cols-2">
+          <div class="card">
+            <h3>Do's</h3>
+            <ul>
+              <li>Hoist the flag in a respectful position, higher than banners.</li>
+              <li>Ensure the saffron band is always on top when hoisted horizontally.</li>
+              <li>Keep the flag clean and well‑maintained.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Don'ts</h3>
+            <ul>
+              <li>Do not use the flag as clothing, drapery, or tablecloth.</li>
+              <li>Do not let the flag touch the ground or water.</li>
+              <li>Do not write or print anything on the flag.</li>
+            </ul>
+          </div>
+        </div>
+        <p class="muted" style="margin-top:10px">Note: Follow the latest Flag Code of India guidelines issued by the Government of India.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="quiz">
+    <div class="container">
+      <h2>Quick Quiz</h2>
+      <form id="quizForm" class="card" onsubmit="return false;">
+        <div class="quiz-q">
+          <p><strong>1) On which date is Independence Day celebrated?</strong></p>
+          <label><input type="radio" name="q1" value="a"> 26 January</label>
+          <label><input type="radio" name="q1" value="b"> 15 August</label>
+          <label><input type="radio" name="q1" value="c"> 2 October</label>
+        </div>
+        <div class="quiz-q">
+          <p><strong>2) Who delivered the “Tryst with Destiny” speech?</strong></p>
+          <label><input type="radio" name="q2" value="a"> Mahatma Gandhi</label>
+          <label><input type="radio" name="q2" value="b"> Dr. B. R. Ambedkar</label>
+          <label><input type="radio" name="q2" value="c"> Jawaharlal Nehru</label>
+        </div>
+        <div class="quiz-q">
+          <p><strong>3) What does the Ashoka Chakra symbolize?</strong></p>
+          <label><input type="radio" name="q3" value="a"> Agricultural prosperity</label>
+          <label><input type="radio" name="q3" value="b"> Eternal law and motion</label>
+          <label><input type="radio" name="q3" value="c"> Military power</label>
+        </div>
+        <div class="quiz-q">
+          <p><strong>4) Which movement began with the Dandi (Salt) March?</strong></p>
+          <label><input type="radio" name="q4" value="a"> Non‑Cooperation Movement</label>
+          <label><input type="radio" name="q4" value="b"> Civil Disobedience Movement</label>
+          <label><input type="radio" name="q4" value="c"> Quit India Movement</label>
+        </div>
+        <div class="quiz-q">
+          <p><strong>5) Independence Day (15 Aug) and Republic Day (26 Jan) are the same event.</strong></p>
+          <label><input type="radio" name="q5" value="a"> True</label>
+          <label><input type="radio" name="q5" value="b"> False</label>
+        </div>
+        <div class="quiz-actions">
+          <button class="btn primary" id="submitQuiz">Check Answers</button>
+          <button class="btn" id="resetQuiz" type="reset">Reset</button>
+        </div>
+        <p id="quizResult" class="muted" style="margin-top:8px"></p>
+      </form>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <h2>Frequently Asked Questions</h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <h3>Why is 15 August significant?</h3>
+          <p>It is the day in 1947 when power was officially transferred from British rule to independent India.</p>
+        </div>
+        <div class="card">
+          <h3>What is the difference between Independence Day and Republic Day?</h3>
+          <p>Independence Day marks freedom from colonial rule (1947). Republic Day (1950) marks the Constitution coming into force and India becoming a republic.</p>
+        </div>
+        <div class="card">
+          <h3>What are common ways to observe the day?</h3>
+          <p>Flag hoisting, community service, cultural programs, listening to patriotic songs, and learning about freedom fighters.</p>
+        </div>
+        <div class="card">
+          <h3>Can I display the flag at home?</h3>
+          <p>Yes—display it respectfully and follow the Flag Code guidelines (orientation, condition, and dignity of the flag).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="year"></span> Independence Day of India — Educational website. Built with semantic HTML, responsive CSS, and  JS.</p>
+      <p class="muted">.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Complete 24 spokes dynamically in the Ashoka Chakra SVG
+    (function(){
+      const svg = document.querySelector('.ashoka svg');
+      if(!svg) return;
+      for(let i=0;i<24;i++){
+        if(i<4) continue; // 4 base spokes already in markup
+        const line = document.createElementNS('http://www.w3.org/2000/svg','line');
+        const angle = (i*(360/24)) * Math.PI/180;
+        const r1 = 30, r2 = 42; // inner and outer radius for spokes
+        const cx = 50, cy = 50;
+        const x1 = cx + r1*Math.cos(angle);
+        const y1 = cy + r1*Math.sin(angle);
+        const x2 = cx + r2*Math.cos(angle);
+        const y2 = cy + r2*Math.sin(angle);
+        line.setAttribute('x1',x1.toFixed(2));
+        line.setAttribute('y1',y1.toFixed(2));
+        line.setAttribute('x2',x2.toFixed(2));
+        line.setAttribute('y2',y2.toFixed(2));
+        line.setAttribute('stroke','#000080');
+        line.setAttribute('stroke-width','2');
+        svg.querySelector('g').appendChild(line);
+      }
+    })();
+
+    // Quiz logic
+    const answers = {q1:'b', q2:'c', q3:'b', q4:'b', q5:'b'};
+    const quizForm = document.getElementById('quizForm');
+    const submitBtn = document.getElementById('submitQuiz');
+    const resultEl = document.getElementById('quizResult');
+
+    submitBtn.addEventListener('click', function(){
+      let score = 0, total = Object.keys(answers).length;
+      Object.keys(answers).forEach(key=>{
+        const chosen = quizForm.querySelector(`input[name="${key}"]:checked`);
+        if(chosen && chosen.value === answers[key]) score++;
+      });
+      resultEl.textContent = `You scored ${score} / ${total}. ` + (score===total? 'Excellent! 🇮🇳':'Keep learning and try again!');
+    });
+  </script>
+</body>
+</html>
